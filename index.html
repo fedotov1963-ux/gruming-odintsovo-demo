@@ -55,7 +55,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdro
 .hero-feats span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}
 .hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .hero-photo{position:relative}
-.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+.hero-photo img{width:100%;height:auto;display:block;border-radius:var(--radius);box-shadow:var(--shadow)}
 .hero-photo .tag{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.95);border-radius:var(--radius-s);padding:10px 16px;font-size:13px;font-weight:700;box-shadow:var(--shadow)}
 .hero-photo .tag small{display:block;font-weight:500;color:var(--muted)}
 
@@ -132,9 +132,8 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdro
 /* галерея */
 .works{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .works figure{position:relative}
-.works img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius-s)}
+.works img{width:100%;height:auto;display:block;border-radius:var(--radius-s)}
 .works figure.wide{grid-column:span 2}
-.works figure.wide img{aspect-ratio:16/9}
 .works figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.94);border-radius:8px;padding:4px 12px;font-size:12px;font-weight:700}
 
 /* отзывы */
@@ -159,15 +158,14 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdro
 
 /* контакты */
 .contacts{background:var(--soft)}
-.cont-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.cont-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px}
+.cont-photos img{width:100%;height:auto;display:block;border-radius:var(--radius-s);box-shadow:var(--shadow)}
 .cont-card{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
 .cont-card h3{font-family:"Onest",sans-serif;font-size:17px;font-weight:700;margin-bottom:14px;text-align:center}
 .crow{display:flex;gap:12px;padding:10px 0;border-top:1px dashed var(--line);font-size:15px;align-items:flex-start}
 .crow:first-of-type{border-top:none}
 .crow .ic{flex:none;width:34px;height:34px;border-radius:10px;background:var(--lime-l);display:flex;align-items:center;justify-content:center}
 .crow a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid var(--lime)}
-.cont-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.cont-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-s);box-shadow:var(--shadow)}
 .map-btn{margin-top:18px;text-align:center}
 
 /* подвал */
@@ -190,7 +188,7 @@ footer a:hover{color:var(--lime)}
   .status-grid{grid-template-columns:1fr}
   .rev-grid{grid-template-columns:1fr}
   .works{grid-template-columns:repeat(2,1fr)}
-  .cont-grid{grid-template-columns:1fr}
+  .cont-photos{grid-template-columns:repeat(3,1fr);gap:10px}
   .nav a.nl{display:none}
 }
 @media (max-width:600px){
@@ -375,19 +373,18 @@ footer a:hover{color:var(--lime)}
     <div class="sec-label" style="display:block;width:max-content">Контакты</div>
     <h2>Как нас найти</h2>
     <p class="sub">Северная улица, 9 — удобно идти пешком из жилых кварталов Одинцова.</p>
-    <div class="cont-grid">
-      <div class="cont-card">
-        <h3>Салон «Груминг»</h3>
-        <div class="crow"><div class="ic">📍</div><div>Московская область, Одинцово,<br>Северная ул., 9</div></div>
-        <div class="crow"><div class="ic">🕘</div><div>Ежедневно<br>09:00–19:00</div></div>
-        <div class="crow"><div class="ic">📞</div><div><a href="tel:+79031630061">+7 903 163-00-61</a></div></div>
-        <div class="crow"><div class="ic">✈️</div><div><a href="https://t.me/89031630061" target="_blank" rel="noopener">Telegram</a> · <a href="https://vk.ru/capibarazoosalon" target="_blank" rel="noopener">ВКонтакте</a></div></div>
-        <div class="map-btn"><a class="btn ghost" href="https://yandex.ru/maps/org/gruming/150722548726/" target="_blank" rel="noopener">Построить маршрут</a></div>
-      </div>
-      <div class="cont-photos">
-        <img src="assets/door.jpg" alt="Вход в салон Груминг на Северной, 9 в Одинцово">
-        <img src="assets/inside-1.jpg" alt="Рабочее место мастера в салоне Груминг">
-      </div>
+    <div class="cont-photos">
+      <img src="assets/door.jpg" alt="Вход в салон Груминг на Северной, 9 в Одинцово">
+      <img src="assets/inside-1.jpg" alt="Рабочее место мастера в салоне Груминг">
+      <img src="assets/inside-2.jpg" alt="Ванна для купания животных в салоне Груминг">
+    </div>
+    <div class="cont-card">
+      <h3>Салон «Груминг»</h3>
+      <div class="crow"><div class="ic">📍</div><div>Московская область, Одинцово,<br>Северная ул., 9</div></div>
+      <div class="crow"><div class="ic">🕘</div><div>Ежедневно<br>09:00–19:00</div></div>
+      <div class="crow"><div class="ic">📞</div><div><a href="tel:+79031630061">+7 903 163-00-61</a></div></div>
+      <div class="crow"><div class="ic">✈️</div><div><a href="https://t.me/89031630061" target="_blank" rel="noopener">Telegram</a> · <a href="https://vk.ru/capibarazoosalon" target="_blank" rel="noopener">ВКонтакте</a></div></div>
+      <div class="map-btn"><a class="btn ghost" href="https://yandex.ru/maps/org/gruming/150722548726/" target="_blank" rel="noopener">Построить маршрут</a></div>
     </div>
   </div>
 </section>
