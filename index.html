@@ -167,6 +167,9 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdro
 .crow .ic{flex:none;width:34px;height:34px;border-radius:10px;background:var(--lime-l);display:flex;align-items:center;justify-content:center}
 .crow a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid var(--lime)}
 .map-btn{margin-top:18px;text-align:center}
+.cont-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:20px;align-items:stretch}
+.cont-map{border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;min-height:420px;background:#e8eaec}
+.cont-map iframe{display:block;width:100%;height:100%;min-height:420px;border:0}
 
 /* подвал */
 footer{background:var(--ink);color:#b9c0c7;padding:34px 0;font-size:14px}
@@ -189,6 +192,9 @@ footer a:hover{color:var(--lime)}
   .rev-grid{grid-template-columns:1fr}
   .works{grid-template-columns:repeat(2,1fr)}
   .cont-photos{grid-template-columns:repeat(3,1fr);gap:10px}
+  .cont-grid{grid-template-columns:1fr}
+  .cont-map{min-height:340px}
+  .cont-map iframe{min-height:340px}
   .nav a.nl{display:none}
 }
 @media (max-width:600px){
@@ -378,13 +384,18 @@ footer a:hover{color:var(--lime)}
       <img src="assets/inside-1.jpg?v=4" width="1100" height="825" alt="Рабочее место мастера в салоне Груминг">
       <img src="assets/inside-2.jpg?v=4" width="960" height="720" alt="Ванна для купания животных в салоне Груминг">
     </div>
-    <div class="cont-card">
-      <h3>Салон «Груминг»</h3>
-      <div class="crow"><div class="ic">📍</div><div>Московская область, Одинцово,<br>Северная ул., 9</div></div>
-      <div class="crow"><div class="ic">🕘</div><div>Ежедневно<br>09:00–19:00</div></div>
-      <div class="crow"><div class="ic">📞</div><div><a href="tel:+79031630061">+7 903 163-00-61</a></div></div>
-      <div class="crow"><div class="ic">✈️</div><div><a href="https://t.me/89031630061" target="_blank" rel="noopener">Telegram</a> · <a href="https://vk.ru/capibarazoosalon" target="_blank" rel="noopener">ВКонтакте</a></div></div>
-      <div class="map-btn"><a class="btn ghost" href="https://yandex.ru/maps/org/gruming/150722548726/" target="_blank" rel="noopener">Построить маршрут</a></div>
+    <div class="cont-grid">
+      <div class="cont-card">
+        <h3>Салон «Груминг»</h3>
+        <div class="crow"><div class="ic">📍</div><div>Московская область, Одинцово,<br>Северная ул., 9</div></div>
+        <div class="crow"><div class="ic">🕘</div><div>Ежедневно<br>09:00–19:00</div></div>
+        <div class="crow"><div class="ic">📞</div><div><a href="tel:+79031630061">+7 903 163-00-61</a></div></div>
+        <div class="crow"><div class="ic">✈️</div><div><a href="https://t.me/89031630061" target="_blank" rel="noopener">Telegram</a> · <a href="https://vk.ru/capibarazoosalon" target="_blank" rel="noopener">ВКонтакте</a></div></div>
+        <div class="map-btn"><a class="btn ghost" href="https://yandex.ru/maps/org/gruming/150722548726/" target="_blank" rel="noopener">Построить маршрут</a></div>
+      </div>
+      <div class="cont-map">
+        <iframe src="https://yandex.ru/map-widget/v1/?text=%D0%9E%D0%B4%D0%B8%D0%BD%D1%86%D0%BE%D0%B2%D0%BE%2C%20%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%209&amp;z=16" title="Карта: салон Груминг, Одинцово, Северная ул., 9" loading="lazy" allowfullscreen></iframe>
+      </div>
     </div>
   </div>
 </section>
