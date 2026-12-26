@@ -237,7 +237,7 @@ footer a:hover{color:var(--lime)}
       </div>
     </div>
     <div class="hero-photo">
-      <img src="assets/hero.jpg?v=2" width="880" height="1100" alt="Шпиц после стрижки в салоне Груминг, Одинцово">
+      <img src="assets/hero.jpg?v=3" width="880" height="1100" alt="Шпиц после стрижки в салоне Груминг, Одинцово">
       <div class="tag">Шпиц после стрижки<small>салон на Северной, 9</small></div>
     </div>
   </div>
@@ -374,9 +374,9 @@ footer a:hover{color:var(--lime)}
     <h2>Как нас найти</h2>
     <p class="sub">Северная улица, 9 — удобно идти пешком из жилых кварталов Одинцова.</p>
     <div class="cont-photos">
-      <img src="assets/door.jpg?v=2" width="960" height="720" alt="Вход в салон Груминг на Северной, 9 в Одинцово">
-      <img src="assets/inside-1.jpg?v=2" width="1100" height="825" alt="Рабочее место мастера в салоне Груминг">
-      <img src="assets/inside-2.jpg?v=2" width="960" height="720" alt="Ванна для купания животных в салоне Груминг">
+      <img src="assets/door.jpg?v=3" width="960" height="720" alt="Вход в салон Груминг на Северной, 9 в Одинцово">
+      <img src="assets/inside-1.jpg?v=3" width="1100" height="825" alt="Рабочее место мастера в салоне Груминг">
+      <img src="assets/inside-2.jpg?v=3" width="960" height="720" alt="Ванна для купания животных в салоне Груминг">
     </div>
     <div class="cont-card">
       <h3>Салон «Груминг»</h3>
@@ -481,7 +481,7 @@ const WORKS = [
   {src:"work-09.jpg", cap:"Кошка в салоне", w:880, h:1100}
 ];
 document.getElementById("works-grid").innerHTML = WORKS.map(w =>
-  `<figure class="${w.wide ? "wide" : ""}"><img src="assets/${w.src}?v=2" width="${w.w}" height="${w.h}" alt="${w.cap} — работа салона Груминг, Одинцово" loading="lazy"><figcaption>${w.cap}</figcaption></figure>`).join("");
+  `<figure class="${w.wide ? "wide" : ""}"><img src="assets/${w.src}?v=3" width="${w.w}" height="${w.h}" alt="${w.cap} — работа салона Груминг, Одинцово" loading="lazy"><figcaption>${w.cap}</figcaption></figure>`).join("");
 
 /* ВИДЖЕТ ЗАПИСИ: услуга -> дата/время -> контакты -> готово */
 const state = {cat:null, svc:null, price:0, day:null, slot:null};
