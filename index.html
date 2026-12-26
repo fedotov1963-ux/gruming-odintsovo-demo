@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Груминг — зоосалон в Одинцово на Северной, 9 | Стрижка собак и кошек, экспресс-линька</title>
+<meta name="description" content="Груминг-салон «Груминг» в Одинцово, Северная ул., 9: стрижка собак и кошек, экспресс-линька, SPA-уход для шерсти. Мастера Юлия и Оксана. Работаем ежедневно 09:00–19:00. Онлайн-запись.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#22262b; --ink-2:#3a4046; --muted:#6b7278;
+  --lime:#b5d944; --lime-d:#8fb320; --lime-l:#f2f8dd;
+  --bg:#ffffff; --soft:#f6f7f4; --line:#e4e7e0;
+  --radius:20px; --radius-s:14px;
+  --shadow:0 10px 30px rgba(34,38,43,.08);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Onest",system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+h1,h2,h3{font-family:"Unbounded",sans-serif;line-height:1.18}
+h2{font-size:clamp(24px,3.6vw,36px);text-align:center;margin-bottom:10px}
+.sub{color:var(--muted);text-align:center;max-width:620px;margin:0 auto 40px;font-size:17px}
+.sec-label{display:inline-block;background:var(--lime-l);color:var(--lime-d);font-weight:700;font-size:13px;letter-spacing:.8px;text-transform:uppercase;padding:6px 16px;border-radius:999px;margin:0 auto 14px}
+
+/* шапка */
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;height:66px}
+.logo{font-family:"Unbounded",sans-serif;font-weight:900;font-size:19px;text-decoration:none;color:var(--ink)}
+.logo em{font-style:normal;color:var(--lime-d)}
+.nav a.nl{color:var(--ink-2);text-decoration:none;font-size:14px}
+.nav a.nl:hover{color:var(--lime-d)}
+.nav .tel{margin-left:auto;font-weight:700;color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap}
+.btn{display:inline-block;background:var(--lime);color:var(--ink)!important;padding:13px 28px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;border:none;cursor:pointer;transition:.18s;line-height:1.25}
+.btn:hover{background:var(--lime-d);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink)!important;border:2px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff!important}
+.btn.big{font-size:17px;padding:16px 34px}
+
+/* hero */
+.hero{background:linear-gradient(160deg,#f9fbf3 0%,#eef4da 100%);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding-top:56px;padding-bottom:56px}
+.pill{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:14px;font-weight:700;width:max-content;margin:0 auto 18px;box-shadow:var(--shadow)}
+.pill .dot{width:9px;height:9px;border-radius:50%;background:var(--lime)}
+.pill b{color:var(--lime-d)}
+.hero h1{font-size:clamp(28px,4.2vw,46px);margin-bottom:16px;text-align:center}
+.hero h1 em{font-style:normal;color:var(--lime-d)}
+.hero .lead{color:var(--ink-2);font-size:17px;text-align:center;max-width:520px;margin:0 auto 26px}
+.hero-feats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px}
+.hero-feats span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+.hero-photo .tag{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.95);border-radius:var(--radius-s);padding:10px 16px;font-size:13px;font-weight:700;box-shadow:var(--shadow)}
+.hero-photo .tag small{display:block;font-weight:500;color:var(--muted)}
+
+/* услуги */
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;align-items:start}
+.cat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.cat>button{width:100%;display:flex;align-items:center;gap:14px;background:none;border:none;cursor:pointer;padding:20px 22px;text-align:left;font-family:"Onest",sans-serif}
+.cat>button .ic{width:44px;height:44px;border-radius:12px;background:var(--lime-l);display:flex;align-items:center;justify-content:center;font-size:22px;flex:none}
+.cat>button h3{font-family:"Onest",sans-serif;font-size:18px;font-weight:700}
+.cat>button .cnt{color:var(--muted);font-size:13px;display:block;font-weight:400}
+.cat>button .arr{margin-left:auto;color:var(--lime-d);transition:.2s;font-size:18px}
+.cat.open>button .arr{transform:rotate(180deg)}
+.cat .body{display:none;padding:0 22px 20px}
+.cat.open .body{display:block}
+.svc{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px dashed var(--line);font-size:15px}
+.svc:first-child{border-top:none}
+.svc .p{font-weight:700;white-space:nowrap}
+.svc small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+
+/* запись */
+.book-sec{background:var(--ink);color:#fff}
+.book-sec h2{color:#fff}
+.book-sec .sub{color:#b9c0c7}
+.bookbox{max-width:640px;margin:0 auto;background:#fff;color:var(--ink);border-radius:var(--radius);padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.steps{display:flex;gap:8px;justify-content:center;margin-bottom:22px}
+.steps i{width:34px;height:6px;border-radius:3px;background:var(--line)}
+.steps i.on{background:var(--lime)}
+.bstep h3{text-align:center;font-family:"Onest",sans-serif;font-size:19px;font-weight:700;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:18px}
+.chips button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;font-size:14px;font-weight:600;cursor:pointer;font-family:"Onest",sans-serif;transition:.15s}
+.chips button.on{border-color:var(--lime-d);background:var(--lime-l)}
+.svcgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-height:300px;overflow:auto;padding:4px}
+.svcgrid label{display:flex;justify-content:space-between;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:var(--radius-s);padding:10px 14px;font-size:14px;cursor:pointer}
+.svcgrid label:has(input:checked){border-color:var(--lime-d);background:var(--lime-l)}
+.svcgrid input{display:none}
+.svcgrid b{white-space:nowrap}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:14px}
+.days button{flex:none;width:64px;border:1.5px solid var(--line);background:#fff;border-radius:var(--radius-s);padding:9px 0;font-family:"Onest",sans-serif;cursor:pointer;text-align:center}
+.days button .d{font-size:12px;color:var(--muted)}
+.days button .n{font-weight:700;font-size:16px}
+.days button.on{border-color:var(--lime-d);background:var(--lime-l)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.slots button{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:9px 0;font-size:14px;font-weight:600;cursor:pointer;font-family:"Onest",sans-serif}
+.slots button.on{border-color:var(--lime-d);background:var(--lime-l)}
+.slots button.off{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.freeinfo{text-align:center;color:var(--muted);font-size:13px;margin-top:10px}
+.field{margin-bottom:14px}
+.field input,.field textarea{width:100%;border:1.5px solid var(--line);border-radius:var(--radius-s);padding:12px 14px;font-size:15px;font-family:"Onest",sans-serif}
+.field input:focus{outline:none;border-color:var(--lime-d)}
+.summary{background:var(--soft);border-radius:var(--radius-s);padding:16px 18px;font-size:15px;margin-bottom:18px}
+.summary div{display:flex;justify-content:space-between;gap:12px;padding:4px 0}
+.summary .total{font-weight:700;border-top:1px solid var(--line);margin-top:6px;padding-top:10px}
+.bnav{display:flex;gap:12px;justify-content:center}
+.bnav .btn{padding:12px 24px;font-size:14px}
+.donebox{text-align:center}
+.donebox .ok{width:64px;height:64px;border-radius:50%;background:var(--lime-l);display:flex;align-items:center;justify-content:center;font-size:32px;margin:0 auto 14px}
+.demo-note{margin-top:14px;text-align:center;font-size:12px;color:var(--muted)}
+
+/* статус готовности */
+.status-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.status-grid .card{background:var(--soft);border-radius:var(--radius);padding:26px 22px;text-align:center}
+.status-grid .num{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--lime);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;margin:0 auto 14px}
+.status-grid h3{font-family:"Onest",sans-serif;font-size:16px;font-weight:700;margin-bottom:8px;text-align:center}
+.status-grid p{color:var(--muted);font-size:14px}
+
+/* мастера */
+.masters{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:760px;margin:0 auto}
+.master{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;text-align:center;box-shadow:var(--shadow)}
+.mono{width:76px;height:76px;border-radius:50%;background:var(--ink);color:var(--lime);display:flex;align-items:center;justify-content:center;font-family:"Unbounded",sans-serif;font-weight:900;font-size:28px;margin:0 auto 14px}
+.master h3{font-family:"Onest",sans-serif;font-size:18px;font-weight:700;margin-bottom:6px;text-align:center}
+.master .role{color:var(--lime-d);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.6px;margin-bottom:10px;text-align:center}
+.master p{color:var(--muted);font-size:14px}
+
+/* галерея */
+.works{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.works figure{position:relative}
+.works img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius-s)}
+.works figure.wide{grid-column:span 2}
+.works figure.wide img{aspect-ratio:16/9}
+.works figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.94);border-radius:8px;padding:4px 12px;font-size:12px;font-weight:700}
+
+/* отзывы */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+.rev{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.rev .stars{color:var(--lime-d);font-size:15px;letter-spacing:2px;text-align:center}
+.rev p{font-size:14px;color:var(--ink-2);margin:10px 0 14px}
+.rev .who{text-align:center}
+.rev .who b{font-size:14px}
+.rev .who span{display:block;color:var(--muted);font-size:12px}
+.rate-pill{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 auto 34px;background:var(--lime-l);border-radius:999px;padding:10px 22px;max-width:100%;width:max-content;flex-wrap:wrap;text-align:center;font-weight:700}
+.rate-pill b{font-family:"Unbounded",sans-serif;font-size:20px;color:var(--lime-d)}
+
+/* faq */
+.faq{max-width:720px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius-s);margin-bottom:10px;overflow:hidden}
+.faq summary{cursor:pointer;padding:16px 20px;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"▾";color:var(--lime-d);transition:.2s}
+.faq details[open] summary::after{transform:rotate(180deg)}
+.faq .a{padding:0 20px 16px;color:var(--muted);font-size:14px}
+
+/* контакты */
+.contacts{background:var(--soft)}
+.cont-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.cont-card{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.cont-card h3{font-family:"Onest",sans-serif;font-size:17px;font-weight:700;margin-bottom:14px;text-align:center}
+.crow{display:flex;gap:12px;padding:10px 0;border-top:1px dashed var(--line);font-size:15px;align-items:flex-start}
+.crow:first-of-type{border-top:none}
+.crow .ic{flex:none;width:34px;height:34px;border-radius:10px;background:var(--lime-l);display:flex;align-items:center;justify-content:center}
+.crow a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1px solid var(--lime)}
+.cont-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cont-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-s);box-shadow:var(--shadow)}
+.map-btn{margin-top:18px;text-align:center}
+
+/* подвал */
+footer{background:var(--ink);color:#b9c0c7;padding:34px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+footer b{color:#fff;font-family:"Unbounded",sans-serif}
+footer a{color:#b9c0c7;text-decoration:none}
+footer a:hover{color:var(--lime)}
+
+/* мобильный dock */
+.dock{display:none;position:fixed;left:0;right:0;bottom:0;z-index:70;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px}
+.dock a{flex:1;text-align:center;font-size:17px;font-weight:700;padding:15px 8px;border-radius:12px;text-decoration:none;display:flex;align-items:center;justify-content:center}
+.dock a.call{background:var(--ink);color:#fff}
+.dock a.book{background:var(--lime);color:var(--ink)}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:30px}
+  .hero-photo{max-width:420px;margin:0 auto;width:100%}
+  .cats{grid-template-columns:1fr}
+  .status-grid{grid-template-columns:1fr}
+  .rev-grid{grid-template-columns:1fr}
+  .works{grid-template-columns:repeat(2,1fr)}
+  .cont-grid{grid-template-columns:1fr}
+  .nav a.nl{display:none}
+}
+@media (max-width:600px){
+  section{padding:52px 0}
+  .nav .tel{display:none}
+  .dock{display:flex}
+  body{padding-bottom:76px}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  .svcgrid{grid-template-columns:1fr}
+  .masters{grid-template-columns:1fr}
+  .works figure.wide{grid-column:span 2}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Груминг<em>.</em></a>
+    <a class="nav nl" href="#services">Услуги и цены</a>
+    <a class="nav nl" href="#book">Запись</a>
+    <a class="nav nl" href="#works">Работы</a>
+    <a class="nav nl" href="#reviews">Отзывы</a>
+    <a class="nav nl" href="#contacts">Контакты</a>
+    <a class="tel" href="tel:+79031630061">+7 903 163-00-61</a>
+    <a class="btn" href="#book">Записаться</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="pill"><span class="dot"></span> Рейтинг на Картах <b>4,5</b> · 19 оценок</div>
+      <h1>Груминг в Одинцове: собаки и кошки выходят от нас красивыми</h1>
+      <p class="lead">Стрижка по породе, экспресс-линька и SPA-уход на Северной, 9. Мастера работают и с крупными, и с тревожными питомцами — часто попадаем «день в день».</p>
+      <div class="hero-feats">
+        <span>Ежедневно 09:00–19:00</span>
+        <span>Запись «день в день»</span>
+        <span>Собаки и кошки</span>
+        <span>Крупные породы</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn big" href="#book">Записаться онлайн</a>
+        <a class="btn big ghost" href="tel:+79031630061">Позвонить</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="assets/hero.jpg" alt="Шпиц после стрижки в салоне Груминг, Одинцово">
+      <div class="tag">Шпиц после стрижки<small>салон на Северной, 9</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- УСЛУГИ -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-label" style="display:block;width:max-content">Прайс</div>
+    <h2>Услуги и цены</h2>
+    <p class="sub">Комплекс включает: стрижку когтей, чистку ушей, уход за лапами, мытье двумя шампунями с кондиционером, сушку и стрижку или экспресс-линьку.</p>
+    <div class="cats" id="cats"></div>
+  </div>
+</section>
+
+<!-- ЗАПИСЬ -->
+<section class="book-sec" id="book">
+  <div class="wrap">
+    <div class="sec-label" style="display:block;width:max-content">Онлайн-запись</div>
+    <h2>Запись на сайте</h2>
+    <p class="sub">Выберите услугу и удобное время — салон подтвердит запись и позвонит за 15 минут до окончания процедуры.</p>
+    <div class="bookbox">
+      <div class="steps" id="steps"><i class="on"></i><i></i><i></i></div>
+      <div id="bbody"></div>
+      <p class="demo-note">Демо-версия: заявка никуда не отправляется.</p>
+    </div>
+  </div>
+</section>
+
+<!-- СТАТУС ГОТОВНОСТИ -->
+<section id="status">
+  <div class="wrap">
+    <div class="sec-label" style="display:block;width:max-content">Без ожидания</div>
+    <h2>Не нужно ждать в салоне</h2>
+    <p class="sub">Оставьте питомца мастеру и занимайтесь своими делами — мы сообщим, когда всё будет готово.</p>
+    <div class="status-grid">
+      <div class="card">
+        <div class="num">1</div>
+        <h3>Оставляете питомца</h3>
+        <p>На приёме фиксируем услугу и ориентировочное время окончания.</p>
+      </div>
+      <div class="card">
+        <div class="num">2</div>
+        <h3>Занимаетесь своими делами</h3>
+        <p>Зону ожидания заменяет статус в записи: видно, что питомец в работе.</p>
+      </div>
+      <div class="card">
+        <div class="num">3</div>
+        <h3>Звонок за 15 минут</h3>
+        <p>Позвоним заранее — приходите к готовому результату, не дожидаясь на улице.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- МАСТЕРА -->
+<section id="masters" style="background:var(--soft)">
+  <div class="wrap">
+    <div class="sec-label" style="display:block;width:max-content">Команда</div>
+    <h2>Наши мастера</h2>
+    <p class="sub">К нам возвращаются к питомцам, а к мастерам — по имени.</p>
+    <div class="masters">
+      <div class="master">
+        <div class="mono">Ю</div>
+        <h3>Юлия</h3>
+        <div class="role">Грумер · основатель салона</div>
+        <p>Стрижка собак и кошек, работа с тревожными питомцами. «Собака Юлю полюбила — и есть за что», пишут хозяева в отзывах.</p>
+      </div>
+      <div class="master">
+        <div class="mono">О</div>
+        <h3>Оксана</h3>
+        <div class="role">Грумер</div>
+        <p>Комплексные стрижки мелких пород: мальтипу, йорки, бишоны. Гигиенические процедуры и укладки.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ГАЛЕРЕЯ -->
+<section id="works">
+  <div class="wrap">
+    <div class="sec-label" style="display:block;width:max-content">Работы</div>
+    <h2>Питомцы после груминга</h2>
+    <p class="sub">Фото из нашего салона: до встречи — и после.</p>
+    <div class="works" id="works-grid"></div>
+  </div>
+</section>
+
+<!-- ОТЗЫВЫ -->
+<section id="reviews" style="background:var(--soft)">
+  <div class="wrap">
+    <div class="sec-label" style="display:block;width:max-content">Отзывы</div>
+    <h2>Что говорят хозяева</h2>
+    <div class="rate-pill"><b>4,5</b> средняя оценка · 19 оценок на Яндекс.Картах</div>
+    <div class="rev-grid" id="rev-grid"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-label" style="display:block;width:max-content">Вопросы</div>
+    <h2>Частые вопросы</h2>
+    <p class="sub">Собрали то, о чём спрашивают чаще всего перед первым визитом.</p>
+    <div class="faq">
+      <details>
+        <summary>Можно ли попасть на груминг в день обращения?</summary>
+        <div class="a">Да, часто получается «день в день» — в непиковые часы. Оставьте заявку онлайн или позвоните: подскажем ближайшее окно.</div>
+      </details>
+      <details>
+        <summary>Нужно ли ждать в салоне, пока стригут питомца?</summary>
+        <div class="a">Нет, зона ожидания не обязательна: фиксируем время окончания и звоним за 15 минут до готовности. Статус виден в вашей записи.</div>
+      </details>
+      <details>
+        <summary>К кому записаться — к Юлии или к Оксане?</summary>
+        <div class="a">Оба мастера работают со всеми услугами прайса. Если питомец тревожный — напишите об этом в комментарии, подберём мастера и подход.</div>
+      </details>
+      <details>
+        <summary>Что входит в комплексную стрижку?</summary>
+        <div class="a">Стрижка когтей, чистка ушей, уход за лапами, мытье двумя шампунями с кондиционером, сушка и стрижка (или экспресс-линька для нестригущихся пород).</div>
+      </details>
+      <details>
+        <summary>Стрижёте ли крупных собак и кошек?</summary>
+        <div class="a">Да: хаски, лабрадоры, овчарки, самоеды, мейн-куны — для них отдельные позиции прайса. Для кошек есть стрижка «кот-лев» и работа с тревожными животными.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section class="contacts" id="contacts">
+  <div class="wrap">
+    <div class="sec-label" style="display:block;width:max-content">Контакты</div>
+    <h2>Как нас найти</h2>
+    <p class="sub">Северная улица, 9 — удобно идти пешком из жилых кварталов Одинцова.</p>
+    <div class="cont-grid">
+      <div class="cont-card">
+        <h3>Салон «Груминг»</h3>
+        <div class="crow"><div class="ic">📍</div><div>Московская область, Одинцово,<br>Северная ул., 9</div></div>
+        <div class="crow"><div class="ic">🕘</div><div>Ежедневно<br>09:00–19:00</div></div>
+        <div class="crow"><div class="ic">📞</div><div><a href="tel:+79031630061">+7 903 163-00-61</a></div></div>
+        <div class="crow"><div class="ic">✈️</div><div><a href="https://t.me/89031630061" target="_blank" rel="noopener">Telegram</a> · <a href="https://vk.ru/capibarazoosalon" target="_blank" rel="noopener">ВКонтакте</a></div></div>
+        <div class="map-btn"><a class="btn ghost" href="https://yandex.ru/maps/org/gruming/150722548726/" target="_blank" rel="noopener">Построить маршрут</a></div>
+      </div>
+      <div class="cont-photos">
+        <img src="assets/door.jpg" alt="Вход в салон Груминг на Северной, 9 в Одинцово">
+        <img src="assets/inside-1.jpg" alt="Рабочее место мастера в салоне Груминг">
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>Груминг<em style="color:var(--lime)">.</em></b>
+    <span>Зоосалон · Одинцово, Северная ул., 9 · Ежедневно 09:00–19:00</span>
+    <a href="tel:+79031630061">+7 903 163-00-61</a>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="call" href="tel:+79031630061">Позвонить</a>
+  <a class="book" href="#book">Записаться</a>
+</div>
+
+<script>
+/* ПРАЙС — реальные позиции карточки (обновлено 23 октября) */
+const PRICE = {
+  dogs: [
+    ["Комплекс Йорк", 2900], ["Комплекс Бишон", 2900], ["Комплекс Мальтийская болонка", 2700],
+    ["Комплекс Мальтипу", 2700], ["Комплекс Мопс", 2500], ["Комплекс Пекинес", 2500],
+    ["Комплекс Французский бульдог", 2500], ["Комплекс Чихуа длинношерстный", 2500],
+    ["Комплекс Пудель (до 30 см)", 2700], ["Комплекс Пудель (свыше 30 см)", 3500],
+    ["Комплекс Шпиц (до 30 см)", 2900], ["Комплекс Шпиц (свыше 30 см)", 3300],
+    ["Комплекс Корги", 3200], ["Комплекс Кавалер-кинг-чарльз-спаниель", 3300],
+    ["Комплекс Английский спаниель", 3300], ["Комплекс Американский спаниель", 3300],
+    ["Комплекс Такса (гладкошёрстная)", 2500], ["Комплекс Такса (длинношёрстная)", 2500],
+    ["Комплекс Джек-рассел", 2500], ["Комплекс Бигль", 2900], ["Комплекс Сиба-ину", 3500],
+    ["Комплекс Бордер-колли", 3700], ["Комплекс Хаски", 4500], ["Комплекс Лабрадор", 4500],
+    ["Комплекс Акита-ину", 5000], ["Комплекс Овчарка", 5100], ["Комплекс Маламут", 6000],
+    ["Комплекс Самоед", 6000]
+  ],
+  cats: [
+    ["Стрижка «кот-лев»", 2900, "под машинку + когти + уши, без мытья"],
+    ["Комплекс «кот-лев»", 3300, "под машинку + когти + уши + мытьё и сушка"],
+    ["Стрижка «кот-лев» мейн-кун", 3000, "без мытья"],
+    ["Комплекс «кот-лев» мейн-кун", 3300, "с мытьём и сушкой"]
+  ],
+  line: [
+    ["Вычёс (экспресс-линька)", 2900, "вычёсывание + когти + уши, без мытья"],
+    ["Вычёс мейн-кун", 3000],
+    ["Экспресс-линька", 3500, "вычёсывание + когти + уши + мытьё + сушка"],
+    ["Экспресс-линька мейн-кун", 3700]
+  ],
+  spa: [
+    ["SPA-маска для шерсти, мелкие породы", 600, "15–20 минут в маске, прогрев, гель на лапки и носик"],
+    ["SPA-маска для шерсти, средние породы", 800],
+    ["SPA-маска для шерсти, крупные породы", 1000]
+  ]
+};
+const CATS = [
+  {key:"dogs", ic:"🐶", title:"Стрижка собак", cnt:"26 пород и комплексов · 2500–6000 ₽"},
+  {key:"cats", ic:"🐱", title:"Стрижка кошек", cnt:"«Кот-лев» и мейн-куны · 2900–3300 ₽"},
+  {key:"line", ic:"✨", title:"Экспресс-линька", cnt:"вычёсывание подшёрстка · 2900–3700 ₽"},
+  {key:"spa", ic:"🛁", title:"SPA-уход", cnt:"маски для шерсти · 600–1000 ₽"}
+];
+const fmt = n => n.toLocaleString("ru-RU") + " ₽";
+
+/* прайс-аккордеон */
+const catsBox = document.getElementById("cats");
+CATS.forEach((c, i) => {
+  const el = document.createElement("div");
+  el.className = "cat" + (i === 0 ? " open" : "");
+  const rows = PRICE[c.key].map(s => `<div class="svc"><div>${s[0]}${s[2] ? `<small>${s[2]}</small>` : ""}</div><div class="p">${fmt(s[1])}</div></div>`).join("");
+  el.innerHTML = `<button type="button"><span class="ic">${c.ic}</span><span><h3>${c.title}</h3><span class="cnt">${c.cnt}</span></span><span class="arr">▾</span></button><div class="body">${rows}</div>`;
+  el.querySelector("button").addEventListener("click", () => el.classList.toggle("open"));
+  catsBox.appendChild(el);
+});
+
+/* отзывы */
+const REVIEWS = [
+  {t:"Отличный сервис. Большое спасибо Юлии за отличную работу. Кошка после груминга пахнет свежестью альпийских лугов. А самое главное — попали на груминг день в день. Это редкость!", a:"Никита Петров", d:"6 июля"},
+  {t:"Мастер Юлия — профессионал, умеет обращаться с животными, терпелива в работе. За час кошку очень хорошо вычесали, искупали, высушили, подстригли коготочки, почистили ушки.", a:"Ольга В.", d:"21 марта 2025"},
+  {t:"Были у Юлии с моей любимой собакой несколько раз. Собака Юлю полюбила — и есть за что. Она замечательный мастер. Салон близко к дому, будем ходить только к ней.", a:"Инкогнито 1628", d:"24 февраля 2025"},
+  {t:"Моя собака не любит новых людей и порой агрессирует. Девушка знает подход к животным и довольно легко расположила её к себе — я была удивлена. Однозначно советую.", a:"Ника Маева", d:"6 февраля"},
+  {t:"Приводил кота к мастеру Юлии — всё отлично сделали, цены шикарные, персонал приветлив. Приду ещё раз, всем советую.", a:"Яков Шипица", d:"24 февраля 2025"},
+  {t:"Наконец-то можно не тащить кота через полгорода на стрижку! Мастер — огонь. Стрижка кота за 20 минут — это просто космос.", a:"Юля", d:"18 декабря 2025"}
+];
+document.getElementById("rev-grid").innerHTML = REVIEWS.map(r =>
+  `<div class="rev"><div class="stars">★★★★★</div><p>«${r.t}»</p><div class="who"><b>${r.a}</b><span>${r.d} · Яндекс.Карты</span></div></div>`).join("");
+
+/* галерея */
+const WORKS = [
+  {src:"work-01.jpg", cap:"Шпиц"},
+  {src:"work-02.jpg", cap:"Купание", wide:true},
+  {src:"work-03.jpg", cap:"Спаниель"},
+  {src:"work-04.jpg", cap:"Пудель"},
+  {src:"work-05.jpg", cap:"Экспресс-линька", wide:true},
+  {src:"work-06.jpg", cap:"Хаски"},
+  {src:"work-07.jpg", cap:"Кот в салоне"},
+  {src:"work-08.jpg", cap:"Мастер за работой", wide:true},
+  {src:"work-09.jpg", cap:"Кошка в салоне"}
+];
+document.getElementById("works-grid").innerHTML = WORKS.map(w =>
+  `<figure class="${w.wide ? "wide" : ""}"><img src="assets/${w.src}" alt="${w.cap} — работа салона Груминг, Одинцово" loading="lazy"><figcaption>${w.cap}</figcaption></figure>`).join("");
+
+/* ВИДЖЕТ ЗАПИСИ: услуга -> дата/время -> контакты -> готово */
+const state = {cat:null, svc:null, price:0, day:null, slot:null};
+const bbody = document.getElementById("bbody");
+const stepsEl = document.getElementById("steps");
+let step = 1;
+function setStep(n){ step = n; [...stepsEl.children].forEach((el,i)=>el.classList.toggle("on", i < n)); render(); }
+function hash(str){ let h = 7; for (const ch of str) h = (h*31 + ch.charCodeAt(0)) >>> 0; return h; }
+function render(){
+  if (step === 1){
+    const chips = CATS.map(c => `<button type="button" data-k="${c.key}" class="${state.cat===c.key?"on":""}">${c.ic} ${c.title}</button>`).join("");
+    let grid = "";
+    if (state.cat){
+      grid = `<div class="svcgrid">` + PRICE[state.cat].map((s,i) =>
+        `<label><span>${s[0]}${s[2]?`<br><small style="color:var(--muted)">${s[2]}</small>`:""}</span><b>${fmt(s[1])}</b><input type="radio" name="svc" value="${i}" ${state.svc===i?"checked":""}></label>`).join("") + `</div>`;
+    }
+    bbody.innerHTML = `<div class="bstep"><h3>1. Выберите услугу</h3><div class="chips">${chips}</div>${grid}<div class="bnav" style="margin-top:18px"><button class="btn" id="next1" ${state.svc===null?"disabled style='opacity:.4'":""}>Дальше</button></div></div>`;
+    bbody.querySelectorAll(".chips button").forEach(b => b.addEventListener("click", () => { state.cat = b.dataset.k; state.svc = null; render(); }));
+    bbody.querySelectorAll("input[name=svc]").forEach(r => r.addEventListener("change", () => { state.svc = +r.value; state.price = PRICE[state.cat][state.svc][1]; render(); }));
+    const n1 = document.getElementById("next1");
+    if (n1) n1.addEventListener("click", () => setStep(2));
+  }
+  if (step === 2){
+    const days = [];
+    const now = new Date();
+    for (let i = 1; i <= 10; i++){
+      const d = new Date(now); d.setDate(d.getDate() + i);
+      days.push(d);
+    }
+    const WD = ["вс","пн","вт","ср","чт","пт","сб"];
+    const MO = ["янв","фев","мар","апр","мая","июн","июл","авг","сен","окт","ноя","дек"];
+    const daysHtml = days.map((d,i) => `<button type="button" data-i="${i}" class="${state.day===i?"on":""}"><span class="d">${WD[d.getDay()]}</span><br><span class="n">${d.getDate()} ${MO[d.getMonth()]}</span></button>`).join("");
+    let slots = "";
+    if (state.day !== null){
+      const d = days[state.day];
+      const key = d.toDateString();
+      const ALL = ["10:00","11:00","12:00","13:00","14:00","15:00","16:00","17:00","18:00"];
+      const h = hash(key + (state.svc !== null ? PRICE[state.cat][state.svc][0] : ""));
+      const busy = ALL.filter((_,i) => (h >> i) % 3 === 0);
+      const free = ALL.length - busy.length;
+      slots = `<div class="slots">` + ALL.map(t => `<button type="button" data-t="${t}" class="${busy.includes(t)?"off":""} ${state.slot===t?"on":""}" ${busy.includes(t)?"disabled":""}>${t}</button>`).join("") + `</div><p class="freeinfo">Свободно окон: ${free} из ${ALL.length}</p>`;
+    }
+    bbody.innerHTML = `<div class="bstep"><h3>2. Дата и время</h3><div class="days">${daysHtml}</div>${slots}<div class="bnav" style="margin-top:18px"><button class="btn ghost" id="back2">Назад</button><button class="btn" id="next2" ${state.slot===null?"disabled style='opacity:.4'":""}>Дальше</button></div></div>`;
+    bbody.querySelectorAll(".days button").forEach(b => b.addEventListener("click", () => { state.day = +b.dataset.i; state.slot = null; render(); }));
+    bbody.querySelectorAll(".slots button:not(.off)").forEach(b => b.addEventListener("click", () => { state.slot = b.dataset.t; render(); }));
+    document.getElementById("back2").addEventListener("click", () => setStep(1));
+    const n2 = document.getElementById("next2");
+    if (n2) n2.addEventListener("click", () => setStep(3));
+  }
+  if (step === 3){
+    const svcName = PRICE[state.cat][state.svc][0];
+    const d = new Date(); d.setDate(d.getDate() + 1 + (state.day || 0));
+    bbody.innerHTML = `<div class="bstep"><h3>3. Ваши контакты</h3>
+      <div class="summary">
+        <div><span>Услуга</span><b>${svcName}</b></div>
+        <div><span>Мастер</span><b>Юлия или Оксана</b></div>
+        <div><span>Дата и время</span><b>${d.toLocaleDateString("ru-RU")} · ${state.slot}</b></div>
+        <div class="total"><span>Итого</span><b>${fmt(state.price)}</b></div>
+      </div>
+      <div class="field"><input id="f-name" type="text" placeholder="Ваше имя"></div>
+      <div class="field"><input id="f-phone" type="tel" placeholder="Телефон для подтверждения"></div>
+      <div class="field"><input id="f-pet" type="text" placeholder="Питомец и пожелания (порода, характер)"></div>
+      <div class="bnav"><button class="btn ghost" id="back3">Назад</button><button class="btn" id="next3">Записаться</button></div></div>`;
+    document.getElementById("back3").addEventListener("click", () => setStep(2));
+    document.getElementById("next3").addEventListener("click", () => {
+      const name = document.getElementById("f-name").value.trim();
+      const phone = document.getElementById("f-phone").value.trim();
+      if (!name || !phone){ alert("Заполните имя и телефон"); return; }
+      setStep(4);
+    });
+  }
+  if (step === 4){
+    const svcName = PRICE[state.cat][state.svc][0];
+    bbody.innerHTML = `<div class="donebox"><div class="ok">✓</div><h3>Заявка создана</h3>
+      <p style="margin:10px 0 4px">${svcName} · ${state.slot}</p>
+      <p style="color:var(--muted);font-size:14px">Салон подтвердит запись по телефону.<br>За 15 минут до окончания процедуры мы вам позвоним.</p></div>`;
+  }
+}
+render();
+</script>
+</body>
+</html>
